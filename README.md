@@ -1,7 +1,3 @@
-Here is a **beautifully formatted, professional GitHub README.md** for your project, with badges, sections, visuals placeholders, installation steps, and clean formatting.
-
----
-
 # 🎬 Movie Rating Prediction & Recommendation System
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue.svg)
