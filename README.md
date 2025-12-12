@@ -13,9 +13,13 @@ A machine learning project that predicts **movie ratings** based on metadata suc
 ## 📌 **Project Overview**
 
 This project aims to:
+
 ✔ Build a regression model that estimates movie ratings
+
 ✔ Analyze key features influencing movie popularity
+
 ✔ Explore data cleaning, NLP-style preprocessing, and feature engineering
+
 ✔ Deliver a fully functional movie **Rating Predictor + Recommender System**
 
 Based on historical IMDb dataset of Indian movies.
