@@ -76,8 +76,8 @@ Evaluated using:
 ## 📁 **Project Structure**
 
 ```
-├── data/
-│   └── IMDb Movies India.csv
+├── IMDb Movies India.csv
+│   
 ├── notebook/
 │   └── movie_rating_predictor.ipynb
 ├── src/
